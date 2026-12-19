@@ -343,53 +343,8 @@ const Projects = () => (
           </div></VSCodeWindow>
         </div>
 
-        <div className="column">
-          <VSCodeWindow file="oracle-to-sql.md"><div className="box">
-            <h1 className="redtitle">Convert Oracle Database to SQL RDBMS</h1>
-            <h3>SQL Server Management Studio</h3>
-            <p className="listtg">
-              Convert a company's Oracle database to SQL and redesign all the tables and sort through
-              the data to create new relationships. Rewrite field names and change field types according to
-              SQL Standards.
-            </p>
-            <br /><br />
-            <a href="https://github.com/raghwaniharin/SQL-601-" >
-              <img src="rs/icons/git.jpg" alt="GitHub" className="imgs5"  />
-            </a>
-          </div></VSCodeWindow>
-        </div>
 
-        <div className="column">
-          <VSCodeWindow file="oracle-to-sql.md"><div className="box">
-            <h1 className="redtitle">Convert Oracle Database to SQL RDBMS</h1>
-            <h3>SQL Server Management Studio</h3>
-            <p className="listtg">
-              Convert a company's Oracle database to SQL and redesign all the tables and sort through
-              the data to create new relationships. Rewrite field names and change field types according to
-              SQL Standards.
-            </p>
-            <br /><br />
-            <a href="https://github.com/raghwaniharin/SQL-601-" >
-              <img src="rs/icons/git.jpg" alt="GitHub" className="imgs5"  />
-            </a>
-          </div></VSCodeWindow>
-        </div>
 
-        <div className="column">
-          <VSCodeWindow file="oracle-to-sql.md"><div className="box">
-            <h1 className="redtitle">Convert Oracle Database to SQL RDBMS</h1>
-            <h3>SQL Server Management Studio</h3>
-            <p className="listtg">
-              Convert a company's Oracle database to SQL and redesign all the tables and sort through
-              the data to create new relationships. Rewrite field names and change field types according to
-              SQL Standards.
-            </p>
-            <br /><br />
-            <a href="https://github.com/raghwaniharin/SQL-601-" >
-              <img src="rs/icons/git.jpg" alt="GitHub" className="imgs5"  />
-            </a>
-          </div></VSCodeWindow>
-        </div>
 
         <div className="column">
           <VSCodeWindow file="falawewe-store.md"><div className="box1">
