@@ -10,6 +10,40 @@ const Projects = () => (
         <div className="column">
           <div className="box1">
             <div className="left">
+              <h1 className="redtitle">KK Decorators - Quote &amp; Business Manager</h1>
+              <h3>Web Application - Business Management Tool</h3>
+
+              <p className="listtg">
+                A web application built for KK Decorators that helps the business generate professional
+                quotes for its clients. The business can apply its own rates and margins to every quote,
+                so pricing always reflects its costs and profit targets.
+              </p>
+
+              <p className="listtg">
+                Beyond quoting, the app helps the business track expenses and manage client schedules.
+                Every client quote is saved, building a searchable database of previous quotes that can
+                be revisited and reused for future jobs.
+              </p>
+            </div>
+
+            <div className="right">
+              <div className="button-container">
+                <button
+                  title="Visit KK Decorators Quote App"
+                  onClick={() => window.open("https://kkdecorators.github.io/Quote/", "_blank")}
+                >
+                  VISIT WEBSITE
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="row">
+        <div className="column">
+          <div className="box1">
+            <div className="left">
               <h1 className="redtitle">KaiMap - Grocery Price Comparison Platform</h1>
               <h3>Full-Stack Development</h3>
 
