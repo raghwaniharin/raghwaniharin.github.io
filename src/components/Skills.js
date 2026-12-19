@@ -23,7 +23,7 @@ const Skills = () => (
       </div>
       <div className="icon">
         <a href="https://en.wikipedia.org/wiki/HTML5" target="_blank" rel="noopener noreferrer">
-        <img src="/icons/html-5-svgrepo-com.png" alt="PowerBI icon" className="icon-image" />
+        <img src="/icons/powerbi.png" alt="PowerBI icon" className="icon-image" />
         </a>
         <span className="icon-label">PowerBI</span>
       </div>

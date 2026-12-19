@@ -1,534 +1,647 @@
-/* border box so all values of padding and margin being accounted for
-    and have a universal font
-*/
+/* ==========================================================
+   Vibrant theme
+   ========================================================== */
 
+:root {
+  --violet: #7c3aed;
+  --pink: #ec4899;
+  --orange: #f97316;
+  --yellow: #facc15;
+  --teal: #14b8a6;
+  --sky: #0ea5e9;
+  --lime: #84cc16;
+  --accent: var(--violet);
 
-/* For small devices (phones, 600px and below) */
-@media (max-width: 600px) {
-  .header {
-    position: static; /* Avoid issues with fixed positioning on small screens */
-    text-align: center; /* Center align navigation */
-  }
+  --ink: #1e1b4b;
+  --muted: #4b5563;
+  --card: rgba(255, 255, 255, 0.82);
+  --card-border: rgba(255, 255, 255, 0.6);
 
-  .rightlink, .leftlink {
-    float: none; /* Disable float */
-    display: block; /* Stack links vertically */
-    text-align: center;
-  }
-
-  .pgtitle {
-    font-size: 20px; /* Reduce font size */
-    padding: 5px;
-  }
-
-  .box, .box1 {
-    flex-direction: column; /* Stack items vertically */
-    gap: 0; /* Reduce spacing */
-    text-align: center;
-  }
-
-  .left, .right {
-    width: 100%; /* Make columns full width */
-  }
-
-  .pic1 {
-    width: 80%; /* Scale down profile picture */
-    height: auto;
-  }
-
-  button {
-    font-size: 14px; /* Adjust button size */
-    padding: 8px 16px;
-  }
+  --grad-main: linear-gradient(135deg, var(--violet), var(--pink), var(--orange));
+  --grad-cool: linear-gradient(135deg, var(--sky), var(--teal), var(--lime));
+  --shadow: 0 10px 30px rgba(76, 29, 149, 0.18);
+  --shadow-hover: 0 18px 40px rgba(236, 72, 153, 0.3);
 }
 
-/* For medium devices (tablets, 601px to 1024px) */
-@media (max-width: 1024px) {
-  .header {
-    padding: 10px 0; /* Reduce padding */
-  }
-
-  .box, .box1 {
-    gap: 10px; /* Reduce spacing between items */
-  }
-
-  .icon-container .icon {
-    flex: 1 1 calc(100% / 5 - 10px); /* Adjust icons for smaller rows */
-  }
-
-  .icon-container {
-    gap: 10px; /* Reduce gap between icons */
-  }
-
-  .icon-label {
-    font-size: 12px; /* Smaller font for labels */
-  }
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Verdana, system-ui, sans-serif;
 }
 
+html {
+  scroll-behavior: smooth;
+}
 
-    * {
-      box-sizing: border-box;
-      font-family:Verdana ;
-    }
+body {
+  margin: 0;
+  min-width: 100px;
+  color: var(--ink);
+  background: linear-gradient(-45deg, #fde68a, #fbcfe8, #c4b5fd, #a5f3fc, #bbf7d0);
+  background-size: 400% 400%;
+  background-attachment: fixed;
+  animation: bgShift 20s ease infinite;
+}
 
-/* have smooth scroll when inpage links are clicked  */
+@keyframes bgShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+a {
+  text-decoration: none;
+}
 
-/* properties for the body to have same color */
+:target {
+  scroll-margin-top: 80px;
+}
 
-    body {
-      margin: 0;
-      min-width: 100px;
-      background-color:   #eeeeee;
-      
-      
-    }
+/* ---------- Header / navigation ---------- */
 
+.header {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 4px solid transparent;
+  border-image: var(--grad-main) 1;
+  box-shadow: 0 4px 20px rgba(124, 58, 237, 0.15);
+}
 
-/* Responsive layout - makes the two in the education hobbies and about me pagecolumns stack on top of each other instead of next to each other */
+.topnav::after {
+  content: "";
+  display: block;
+  clear: both;
+}
 
+.rightlink {
+  float: right;
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+  text-align: center;
+  padding: 10px 16px;
+  margin: 8px 4px;
+  border-radius: 999px;
+  transition: background 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
 
+.rightlink:hover {
+  color: #fff;
+  background: var(--grad-main);
+  transform: translateY(-2px);
+}
 
-/* Style the header/navigation bar */
+.leftlink {
+  float: left;
+  display: block;
+  text-align: center;
+  padding: 12px 10px;
+  transition: transform 0.2s ease;
+}
 
-    .header {
-      background-color: #ffffff;
-      width: 100%;
-      position: fixed;
-      border-bottom: solid ; 
-      z-index: 1; 
-      backdrop-filter: blur(100px);
-      opacity:0.8 ;
+.leftlink:hover {
+  transform: translateY(-3px) rotate(-6deg);
+}
 
-          
-    }
+/* ---------- Icon sizes ---------- */
 
-/* Style the top navigation text links on the right */
+.imgs1, .imgs4 { height: 20px; }
 
-    .rightlink {
-      float: right;
-      display: block;
-      color: #000000;
-      text-align: center;
-      padding: 14px 16px;
-      text-decoration: none;
-    }
+.imgs2 {
+  height: 32px;
+  width: 32px;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
 
-/* text links to change color on hover*/
+.imgs3 {
+  height: 50px;
+  width: 50px;
+  border-radius: 12px;
+  object-fit: cover;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
 
-    .rightlink:hover {
-      color: #ff0000;
-    }
+.imgs5 {
+  height: 80px;
+  width: 80px;
+  margin: 10px 20px 0 0;
+  border-radius: 16px;
+  object-fit: cover;
+  background: #fff;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
 
+.imgs5:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: var(--shadow-hover);
+}
 
-/* Style the top navigation icons links */
+/* ---------- Section titles ---------- */
 
-    .leftlink {
-      float: left;
-      display: block;
-      color: #000000;
-      text-align: center;
-      padding: 14px 16px;
-      text-decoration: none;
-    }
+.pgtitle {
+  display: block;
+  width: fit-content;
+  margin: 40px auto 20px;
+  padding: 6px 36px;
+  text-align: center;
+  font-size: 25px;
+  color: #fff;
+  background: var(--grad-main);
+  background-size: 200% 200%;
+  animation: bgShift 8s ease infinite;
+  border-radius: 999px;
+  box-shadow: var(--shadow);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
 
-/* Change color on hover */
+.pgtitle h1 {
+  margin: 10px 0;
+}
 
-    .leftlink:hover {
-      color: #ff0000;
-    }
-/* icon initial size and other changes for hover */
+/* ---------- Background video (unused but kept) ---------- */
 
-    .imgs1{
-      height: 20px;
-    }
+#myVideo {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -1;
+  opacity: 50%;
+}
 
-    
+/* ---------- Home / hero ---------- */
 
-    .imgs2{
-      height: 30px;
-    }
-    .imgs3{
-      height: 55px;
-      width: 55px;
-    }
-    .imgs4{
-      height: 20px;
-    }
-    .imgs5{
-      height: 95px;
-      width: 95px;
-      margin-right: 25px;
-    }
+.picdiv {
+  margin: 0 auto;
+  width: 300px;
+  padding-top: 120px;
+}
 
-    
-    
+.pic1 {
+  display: block;
+  margin: 0 auto;
+  height: 300px;
+  width: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  padding: 8px;
+  background: conic-gradient(var(--violet), var(--pink), var(--orange), var(--yellow), var(--teal), var(--sky), var(--violet));
+  box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.7), 0 20px 50px rgba(236, 72, 153, 0.45);
+  animation: float 6s ease-in-out infinite;
+}
 
-/* styling on all main titles of all pages  */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-10px); }
+}
 
-    .pgtitle{
-     
-      text-align: center;
-      color:#000000;
-      background-color: #ffffff;
-      border-radius: 15px;
-      font-size:25px ;
-      padding: 10px;
-      
-      margin: 0 auto; /* Horizontally centers the element */
-    display: block; /* Ensures it's treated as a block element */
-    width: fit-content; /* Adjusts width to fit content */
-      border-radius: 15px;
-      
-    }
-    :target {
-      scroll-margin-top: 60px; /* Matches the height of your fixed header */
-  }
-  
+.titleme {
+  padding: 20px 0 40px;
+  text-align: center;
+}
 
-/* to have no underline on any links*/
+.titleme h1,
+.titleimgs h1 {
+  margin: 10px auto;
+  font-size: 68px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  background: linear-gradient(90deg, var(--violet), var(--pink), var(--orange), var(--pink), var(--violet));
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shine 6s linear infinite;
+}
 
-    a{
-      text-decoration: none;
-    }
+@keyframes shine {
+  to { background-position: 200% center; }
+}
 
-/* backgroung video on home page  */
+.titleme h2,
+.titleimgs h2 {
+  display: inline-block;
+  margin: 0;
+  padding: 8px 28px;
+  font-size: 30px;
+  color: #fff;
+  background: var(--grad-cool);
+  border-radius: 999px;
+  box-shadow: 0 8px 24px rgba(20, 184, 166, 0.35);
+}
 
-    #myVideo {
-      position: fixed;
-      right: 0;
-      bottom: 0;
-      min-width: 100%;
-      min-height:100%;
-      z-index: -1;
-      opacity: 50%;
-    }
-    
-/* my profile pic formatings */
+.infohome {
+  max-width: 900px;
+  margin: 0 auto 40px;
+  padding: 28px 32px;
+  font-size: 20px;
+  line-height: 1.6;
+  text-align: center;
+  font-family: Garamond, Georgia, serif;
+  color: var(--ink);
+  background: var(--card);
+  border-radius: 24px;
+  border-left: 8px solid var(--pink);
+  border-right: 8px solid var(--sky);
+  box-shadow: var(--shadow);
+}
 
-    .picdiv{
-      margin-left: auto;
-      margin-right: auto;
-      width:300px ;
-      padding-top: 100px;
-    }
+.infohome p {
+  font-family: inherit;
+  margin: 0;
+}
 
-    .pic1{
-      border-radius: 50%;
-      height: 300px;
-      width: 300px;
-      text-align: center;
-      display: block;
-      margin-right: auto;
-      margin-left: auto;
-    }
+.infohome span {
+  color: var(--pink);
+}
 
-/* styling of information on home page */
+/* ---------- Buttons ---------- */
 
-    .infohome{
-      background-color:rgb(238 238 238 /80%); 
-      color: #000000;
-      font-size: 20px;
-      text-align: center;
-      font-family: Garamond, serif;
-      padding: 20px;
-    }
-
-    .infohome span{
-        color: #008080;
-    }
-
-
-/* box tag is the white box on every page */
 .button-container {
-  display: flex; /* Enables flexbox for the container */
-  flex-direction: column; /* Stacks children vertically */
-  gap: 10px; /* Adds spacing between the buttons */
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
 }
 
 button {
-  padding: 10px 20px;
-  font-size: 16px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
   border: none;
-  background-color: #007BFF;
-  color: white;
-  border-radius: 5px;
+  color: #fff;
+  background: var(--grad-main);
+  background-size: 200% auto;
+  border-radius: 999px;
   cursor: pointer;
-  transition: background-color 0.3s ease;
+  box-shadow: 0 6px 18px rgba(236, 72, 153, 0.35);
+  transition: background-position 0.4s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 button:hover {
-  background-color: #0056b3;
+  background-position: right center;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(124, 58, 237, 0.45);
 }
 
-/* on education page */
-    .box{
-      background-color:rgba(154, 153, 153, 0.25); 
-      min-height: calc(auto + 20px); /* Ensures a minimum height based on content + 20px */
-      height: auto;
-      border-radius: 15px;
-      padding: 10px 10px;
-      
-      
-      
-    }
-    .box1{
-      background-color:rgb(154 153 153 /0.25); 
-      min-height: calc(auto + 20px); /* Ensures a minimum height based on content + 20px */
-      height: auto; 
-      border-radius: 15px;
-      padding: 10px 10px;
-      
-      display: flex; /* Enables flexbox for the container */
-      justify-content: space-between; /* Adds space between the sections */
-      align-items: center; /* Aligns items vertically */
-      gap: 1rem;
-    }
-    .left{
-      width: 60%;
-    }
-    .right{
-      width: 40%;
-      display: flex; /* Ensures proper alignment for content inside the right section */
-      justify-content: center; /* Centers content horizontally in the right section */
-      align-items: center;
-      
-    }
+button:disabled,
+button:disabled:hover {
+  background: #9ca3af !important;
+  box-shadow: none;
+  transform: none;
+  cursor: default;
+}
 
-/* on skills page */
-    .boxskills {
-      background-color:rgb(238 238 238 /80%); 
-      height: 250px ;
-      border-radius: 15px;
-      padding: 10px 10px;
-      text-align: center;
-    }
+/* ---------- Project cards ---------- */
 
-/* on about me page first section */
-    .boxplan{
-      background-color:rgb(238 238 238 /80%); 
-      height: auto ;
-      border-radius: 15px;
-      padding: 10px 10px;
-      text-align: center;
+.row {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
 
-    }
+.column {
+  width: 82%;
+  padding: 15px;
+  margin: 0 auto;
+}
 
-/* links inside the box have the color grey */
-    .boxplan b{
-        color: #008080;
-        font-size: 19px;
-    }
+.box,
+.box1 {
+  position: relative;
+  height: auto;
+  padding: 24px 28px;
+  background: var(--card);
+  border: 1px solid var(--card-border);
+  border-top: 6px solid var(--accent);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
-/* links inside the box have the color grey */
-    .box a{
-        color:  #5a5a5a;
-    }
+.box1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
 
-/* links inside the box on reference page have the color black */
-    .boxref a{
-        color:  #000000;
-    }
+.box:hover,
+.box1:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+}
 
-/* p tags inside the box have the color grey */
-    .box p {
-        color:  #5a5a5a;
-    }
+/* rotate the accent colour from card to card */
+.row:nth-of-type(6n+1) { --accent: var(--violet); }
+.row:nth-of-type(6n+2) { --accent: var(--pink); }
+.row:nth-of-type(6n+3) { --accent: var(--orange); }
+.row:nth-of-type(6n+4) { --accent: var(--teal); }
+.row:nth-of-type(6n+5) { --accent: var(--sky); }
+.row:nth-of-type(6n+6) { --accent: var(--lime); }
+/* rows holding several cards keep cycling per card */
+.column:nth-child(6n+2) { --accent: var(--pink); }
+.column:nth-child(6n+3) { --accent: var(--orange); }
+.column:nth-child(6n+4) { --accent: var(--teal); }
+.column:nth-child(6n+5) { --accent: var(--sky); }
+.column:nth-child(6n+6) { --accent: var(--lime); }
+.column:nth-child(6n+7) { --accent: var(--violet); }
 
-/* pictures inside hobbies page have same formating and same hover formatings */
+.box h3,
+.box1 h3 {
+  display: inline-block;
+  margin: 6px 0 10px;
+  padding: 4px 14px;
+  font-size: 14px;
+  color: #fff;
+  background: var(--accent);
+  border-radius: 999px;
+}
 
-    .boxhobimg{
-      height: 200px;
-      border-radius: 10px;
+.box h4,
+.box1 h4 {
+  color: var(--accent);
+  margin: 6px 0;
+}
 
-    }
+.box p,
+.box1 p {
+  color: var(--muted);
+  line-height: 1.6;
+}
 
-    .boxhobimg:hover{
-      border-radius:10px ;
-      height:210px ;
-    }
+.box a { color: var(--violet); }
 
-/* picture of my plan on about me page */
+.left { width: 60%; }
 
-    .boxplanimg{
-      height: 360px;
-      border-radius: 20px;
-    }
+.right {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
 
-/* to have two equal columns that floats next to each other on education page skills page hobbies part in about me page */
+.right video {
+  max-width: 100%;
+  height: auto;
+  border-radius: 14px;
+  border: 4px solid #fff;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.2);
+  background: #000;
+}
 
-    .column {
-      
-      width: 82%;
-      padding: 15px;
-      margin: 0 auto;     
-    }
-    .row {
-      display: flex; /* Use flexbox for better layout control */
-      flex-direction: column; /* Stack columns vertically */
-      gap: 5px; /* Add spacing between rows */
-    }
+/* titles inside cards */
+.redtitle {
+  text-align: center;
+  font-weight: 800;
+  background: var(--grad-main);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
 
+.listtg {
+  color: var(--muted);
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
 
+/* ---------- Leftover page styles (kept for compatibility) ---------- */
 
-/* home page title formatings  */
+.boxskills,
+.boxplan {
+  background: var(--card);
+  border-radius: 15px;
+  padding: 10px;
+  text-align: center;
+}
+.boxskills { height: 250px; }
+.boxplan b { color: var(--teal); font-size: 19px; }
+.boxref a { color: var(--ink); }
+.boxhobimg { height: 200px; border-radius: 10px; }
+.boxhobimg:hover { height: 210px; }
+.boxplanimg { height: 360px; border-radius: 20px; }
 
-    .titleme{
-      padding: 20px 0px 100px;
-    }
+.titleimgs { background: var(--card); padding: 20px 0; text-align: center; }
+.titleimgs a {
+  background: var(--grad-main);
+  color: #fff;
+  padding: 5px 20px;
+  font-size: 24px;
+  border-radius: 40px;
+}
+.titleimgs a:hover { opacity: 0.8; }
+.titleimgs p { text-align: center; }
 
-     .titleme h1{
-        background-size: 100%;
-        font-size: 68px;
-        color:  #008080;
-        text-align: center;
-        margin-left: auto;
-        margin-right: auto;
-     }
-     .titleme h2{
-       font-size: 38px;
-       color: #008080; 
-       text-align: center;
-     }
+.picref {
+  display: block;
+  margin: 0 auto;
+  height: 230px;
+  width: 230px;
+  border-radius: 50%;
+}
 
+/* ---------- Skills ---------- */
 
+.icon-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px 30px;
+}
 
-/* styles for the title box in gallery page */
+.icon {
+  --tile: var(--violet);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 120px;
+  padding: 18px 10px 14px;
+  background: var(--card);
+  border-radius: 20px;
+  border-bottom: 5px solid var(--tile);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
 
-    .titleimgs {
-      background-color: #ffffff;
-      padding: 20px 0px 20px;
-    }
+.icon:nth-child(7n+1) { --tile: var(--violet); }
+.icon:nth-child(7n+2) { --tile: var(--pink); }
+.icon:nth-child(7n+3) { --tile: var(--orange); }
+.icon:nth-child(7n+4) { --tile: var(--yellow); }
+.icon:nth-child(7n+5) { --tile: var(--teal); }
+.icon:nth-child(7n+6) { --tile: var(--sky); }
+.icon:nth-child(7n+7) { --tile: var(--lime); }
 
-     .titleimgs h1{
-        background-size: 100%;
-        font-size: 68px;
-        color:  #FF0000;
-        text-align: center;
-        margin-left: auto;
-        margin-right: auto;
-     }
-     .titleimgs h2{
-       font-size: 38px;
-       color: #ff0000; 
-       text-align: center;
-     }
+.icon:hover {
+  transform: translateY(-8px) rotate(-2deg);
+  box-shadow: 0 16px 32px rgba(0, 0, 0, 0.18);
+  background: #fff;
+}
 
-     .titleimgs a{
-        background-color:#000000;
-        color:  #ffffff;
-        padding: 5px 20px;
-        font-size: 24px;
-        border-radius:40px ;
-     }
+.icon-image {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  margin-bottom: 10px;
+  transition: transform 0.3s ease;
+}
 
-    .titleimgs a:hover{
-      opacity:0.6 ;
-    }
+.icon:hover .icon-image {
+  transform: scale(1.15);
+}
 
-    .titleimgs p{
-      text-align: center;
-    }
+.icon-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--ink);
+}
 
+/* ---------- Education ---------- */
 
-/* footer styling on all pages */
+ul.listtg {
+  max-width: 900px;
+  margin: 0 auto 50px;
+  padding: 0 20px;
+}
 
-    .footer{
-      text-align: center;
-      background-color:   #ffffff;
-      color:  #000000;
-      
-      margin-bottom: 0px;
-      border-top: solid;
-      opacity: 0.8;
-    }
+.education-item {
+  --edu: var(--violet);
+  position: relative;
+  margin-bottom: 22px;
+  padding: 20px 24px;
+  text-align: center;
+  background: var(--card);
+  border-radius: 20px;
+  border-left: 10px solid var(--edu);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
-    
-    .footer_icons {
-      margin-top: 5px;
-      display: inline-block; /* Ensure content aligns horizontally */
-      align-items: center;
+.education-item:nth-child(4n+1) { --edu: var(--violet); }
+.education-item:nth-child(4n+2) { --edu: var(--pink); }
+.education-item:nth-child(4n+3) { --edu: var(--orange); }
+.education-item:nth-child(4n+4) { --edu: var(--teal); }
+
+.education-item:hover {
+  transform: translateX(6px);
+  box-shadow: var(--shadow-hover);
+}
+
+.education-item h2 {
+  margin: 0 0 8px;
+}
+
+.education-item p {
+  margin: 6px 0;
+  color: var(--muted);
+}
+
+.education-item strong {
+  color: var(--edu);
+}
+
+/* ---------- Footer ---------- */
+
+.footer {
+  margin-bottom: 0;
+  padding: 24px 10px 20px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, var(--violet), var(--pink), var(--orange));
+  background-size: 200% 200%;
+  animation: bgShift 12s ease infinite;
+  letter-spacing: 1px;
+}
+
+.footer p {
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+
+.footer_icons {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.footer .leftlink {
+  float: none;
+  padding: 4px 8px;
+}
+
+/* ==========================================================
+   Responsive (kept last so they override the base rules)
+   ========================================================== */
+
+@media (max-width: 1024px) {
+  .header { padding: 4px 0; }
+  .box, .box1 { gap: 10px; }
+  .column { width: 92%; }
+  .icon { width: 105px; }
+  .icon-label { font-size: 12px; }
+}
+
+@media (max-width: 600px) {
+  .header {
+    position: static;
+    text-align: center;
   }
 
+  .rightlink,
+  .leftlink {
+    float: none;
+    display: inline-block;
+  }
 
-/* styling on all pictures of reference page */
+  .picdiv { padding-top: 30px; width: 80%; }
 
-    .picref{
-      border-radius: 50%;
-      height: 230px;
-      width: 230px;
-      text-align: center;
-      display: block;
-      margin-right: auto;
-      margin-left: auto;
-    }
+  .pic1 {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+  }
 
-/* styling on all pages of red titles */
+  .titleme h1 { font-size: 40px; }
+  .titleme h2 { font-size: 20px; }
+  .infohome { margin: 0 12px 30px; font-size: 18px; padding: 20px; }
 
-    .redtitle {
-      color: #008080;
-      text-align: center;
-    }
+  .pgtitle { font-size: 18px; padding: 4px 22px; }
 
-/* styling on all lists in education page to have same color light grey */ 
- 
-    .listtg {
-      color:  #5a5a5a;
-      list-style-type: none; 
-      padding: 0;
-      margin: 0;
-      align-items: center;
-    }
+  .column { width: 100%; }
 
+  .box, .box1 {
+    flex-direction: column;
+    gap: 0;
+    text-align: center;
+  }
 
-    .icon-container {
-      display: flex; /* Enable Flexbox */
-      flex-wrap: wrap; /* Allow wrapping to the next line */
-      justify-content: center; /* Center content */
-      gap: 20px; /* Space between items */
-      min-height: 450px;
-    }
-    .icon-container .icon {
-      flex: 1 1 calc(100% / 8 - 20px); /* Each icon takes up space for 8 items per row */
-      max-width: calc(100% / 8 - 20px); /* Adjust size for exact 8 icons per row */
-    }
-    
-    .icon:nth-child(n+9) {
-      flex: 1 1 calc(100% / 7 - 20px); /* For the 9th icon onwards, adjust for 7 items per row */
-      max-width: calc(100% / 7 - 20px);
-    }
-    .education-item {
-      margin-bottom: 20px; /* Adds spacing between items */
-      text-align: center; /* Optional: Align text to the left if needed */
-    }
-    
-    .icon {
-      display: flex;
-      flex-direction: column; /* Stack image above text */
-      align-items: center; /* Center align image and text */
-      text-align: center;
-      width: 100px; /* Ensure consistent width for all icons */
-    }
-    
-    .icon-image {
-      width: 80px; /* Set consistent image size */
-      height: 80px;
-      margin-bottom: 10px; /* Space between image and text */
-      transition: transform 0.3s ease; /* Optional: Smooth hover effect */
-    }
-    
-    .icon-label {
-      font-size: 14px; /* Adjust text size as needed */
-      color: #5a5a5a;
-    }
-    
-    .icon-image:hover {
-      transform: scale(1.2); /* Enlarge icon on hover */
-    }
+  .left, .right { width: 100%; }
 
+  .icon { width: 90px; padding: 12px 6px; }
+  .icon-image { width: 48px; height: 48px; }
 
+  button { font-size: 14px; padding: 10px 18px; }
+}
 
-
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
