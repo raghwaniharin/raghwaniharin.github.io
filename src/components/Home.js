@@ -4,7 +4,7 @@ import React from "react";
 const Home = () => (
   <div id="home">
     <div className="picdiv">
-      <img src="rs/jeet/pic.jpg" className="pic1" alt="Profile Pic" />
+      <img src="rs/jeet/pic1.jpg" className="pic1" alt="Profile Pic" />
     </div>
     <div className="titleme">
       <h1>HARIN RAMJI</h1>
