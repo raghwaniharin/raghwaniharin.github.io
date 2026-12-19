@@ -1,4 +1,5 @@
 import React from "react";
+import VSCodeWindow from "./VSCodeWindow";
 
 const Projects = () => (
   <div>
@@ -8,7 +9,7 @@ const Projects = () => (
     <div>
       <div className="row">
         <div className="column">
-          <div className="box1">
+          <VSCodeWindow file="kk-decorators.md"><div className="box1">
             <div className="left">
               <h1 className="redtitle">KK Decorators - Quote &amp; Business Manager</h1>
               <h3>Web Application - Firebase Authentication &amp; Database</h3>
@@ -43,13 +44,13 @@ const Projects = () => (
                 </button>
               </div>
             </div>
-          </div>
+          </div></VSCodeWindow>
         </div>
       </div>
 
       <div className="row">
         <div className="column">
-          <div className="box1">
+          <VSCodeWindow file="kaimap.md"><div className="box1">
             <div className="left">
               <h1 className="redtitle">KaiMap - Grocery Price Comparison Platform</h1>
               <h3>Full-Stack Development</h3>
@@ -77,13 +78,13 @@ const Projects = () => (
                 </button>
               </div>
             </div>
-          </div>
+          </div></VSCodeWindow>
         </div>
       </div>
 
       <div className="row">
         <div className="column">
-          <div className="box1">
+          <VSCodeWindow file="getajob-app.md"><div className="box1">
             <div className="left">
               <h1 className="redtitle">GetAJob App - Knowledgeware Internship</h1>
               <h3>Mobile Application Development</h3>
@@ -104,13 +105,13 @@ const Projects = () => (
                 <p style={{color: "#999", fontStyle: "italic"}}>Internship Project - No Public Repository</p>
               </div>
             </div>
-          </div>
+          </div></VSCodeWindow>
         </div>
       </div>
 
       <div className="row">
         <div className="column">
-          <div className="box1">
+          <VSCodeWindow file="budget-app.md"><div className="box1">
             <div className="left">
               <h1 className="redtitle">Budget App - Mobile <span style={{color: "#ff6b6b", fontSize: "0.8em"}}>(In Progress)</span></h1>
               <h3>React Native / Mobile Development</h3>
@@ -136,13 +137,13 @@ const Projects = () => (
                 </button>
               </div>
             </div>
-          </div>
+          </div></VSCodeWindow>
         </div>
       </div>
 
       <div className="row">
         <div className="column">
-          <div className="box1">
+          <VSCodeWindow file="hotel-data-analysis.md"><div className="box1">
             <div className="left">
               <h1 className="redtitle">Hotel Data Analysis</h1>
               <h3>Tools: WEKA, MS Excel, Power BI, Canva</h3>
@@ -175,13 +176,13 @@ const Projects = () => (
                 </button>
               </div>
             </div>
-          </div>
+          </div></VSCodeWindow>
         </div>
       </div>
 
       <div className="row">
         <div className="column">
-          <div className="box1">
+          <VSCodeWindow file="selenium-mstest.md"><div className="box1">
             <div className="left">
               <h1 className="redtitle">Selenium Automation & MSTest Unit Testing</h1>
               <h3>Tools: Selenium WebDriver, MSTest, Visual Studio</h3>
@@ -218,13 +219,13 @@ const Projects = () => (
                 </button>
               </div>
             </div>
-          </div>
+          </div></VSCodeWindow>
         </div>
       </div>
 
       <div className="row">
         <div className="column">
-          <div className="box1">
+          <VSCodeWindow file="miok-safety-app.md"><div className="box1">
             <div className="left">
               <h1 className="redtitle">MIOK Safety App</h1>
               <h3>Android Studio - Kotlin</h3>
@@ -248,14 +249,14 @@ const Projects = () => (
                 </source>
               </video>
             </div> 
-          </div>
+          </div></VSCodeWindow>
         </div>
       </div>
       <br></br>
         
       <div className="row">
         <div className="column">
-          <div className="box1">
+          <VSCodeWindow file="game-development.md"><div className="box1">
             <div className="left">
               <h1 className="redtitle">Game Development</h1>
 
@@ -294,13 +295,13 @@ const Projects = () => (
                 </button>
               </div>
             </div>
-          </div>
+          </div></VSCodeWindow>
         </div>
       </div>
 
       <div className="row">
         <div className="column">
-          <div className="box1">
+          <VSCodeWindow file="livestock-management.md"><div className="box1">
             <div className="left">
               <h1 className="redtitle">Livestock Management Application</h1>
               <h3>Visual Studio Code - .Net MAUI & C# & SQL</h3>
@@ -323,11 +324,11 @@ const Projects = () => (
                 </source>
               </video>
             </div>
-          </div>
+          </div></VSCodeWindow>
         </div>
 
         <div className="column">
-          <div className="box">
+          <VSCodeWindow file="oracle-to-sql.md"><div className="box">
             <h1 className="redtitle">Convert Oracle Database to SQL RDBMS</h1>
             <h3>SQL Server Management Studio</h3>
             <p className="listtg">
@@ -339,11 +340,11 @@ const Projects = () => (
             <a href="https://github.com/raghwaniharin/SQL-601-" >
               <img src="rs/icons/git.jpg" alt="GitHub" className="imgs5"  />
             </a>
-          </div>
+          </div></VSCodeWindow>
         </div>
 
         <div className="column">
-          <div className="box">
+          <VSCodeWindow file="oracle-to-sql.md"><div className="box">
             <h1 className="redtitle">Convert Oracle Database to SQL RDBMS</h1>
             <h3>SQL Server Management Studio</h3>
             <p className="listtg">
@@ -355,11 +356,11 @@ const Projects = () => (
             <a href="https://github.com/raghwaniharin/SQL-601-" >
               <img src="rs/icons/git.jpg" alt="GitHub" className="imgs5"  />
             </a>
-          </div>
+          </div></VSCodeWindow>
         </div>
 
         <div className="column">
-          <div className="box">
+          <VSCodeWindow file="oracle-to-sql.md"><div className="box">
             <h1 className="redtitle">Convert Oracle Database to SQL RDBMS</h1>
             <h3>SQL Server Management Studio</h3>
             <p className="listtg">
@@ -371,11 +372,11 @@ const Projects = () => (
             <a href="https://github.com/raghwaniharin/SQL-601-" >
               <img src="rs/icons/git.jpg" alt="GitHub" className="imgs5"  />
             </a>
-          </div>
+          </div></VSCodeWindow>
         </div>
 
         <div className="column">
-          <div className="box">
+          <VSCodeWindow file="oracle-to-sql.md"><div className="box">
             <h1 className="redtitle">Convert Oracle Database to SQL RDBMS</h1>
             <h3>SQL Server Management Studio</h3>
             <p className="listtg">
@@ -387,11 +388,11 @@ const Projects = () => (
             <a href="https://github.com/raghwaniharin/SQL-601-" >
               <img src="rs/icons/git.jpg" alt="GitHub" className="imgs5"  />
             </a>
-          </div>
+          </div></VSCodeWindow>
         </div>
 
         <div className="column">
-          <div className="box1">
+          <VSCodeWindow file="falawewe-store.md"><div className="box1">
             <div className="left">
               <h1 className="redtitle">FALAWEWE - African Apparel Store</h1>
               <h3>HTML5, CSS3, JavaScript & Bootstrap</h3>
@@ -418,18 +419,18 @@ const Projects = () => (
                 </source>
               </video>
             </div>
-          </div>
+          </div></VSCodeWindow>
         </div>
 
         <div className="column">
-          <div className="box">
+          <VSCodeWindow file="stuxnet-research.md"><div className="box">
             <h1 className="redtitle">Study the STUXNET Hack</h1>
             <h3>Research Paper/Presentation</h3>
             <p className="listtg">
               As part of the cybersecurity class, I researched the Stuxnet hack and created a simulation of the hack
               on a virtual machine to visualize the attack.
             </p>
-          </div>
+          </div></VSCodeWindow>
         </div>
       </div>
     </div>

@@ -8,6 +8,15 @@ const Skills = () => (
       <h1>My Skills</h1>
     </div>
     <br></br>
+    <div className="section-window">
+    <div className="cmd-window">
+      <div className="cmd-titlebar">
+        <span className="cmd-icon">C:\</span>
+        <span className="cmd-title">Command Prompt</span>
+        <span className="win-controls"><i>&#8212;</i><i>&#9744;</i><i>&#10005;</i></span>
+      </div>
+      <div className="cmd-body">
+        <div className="cmd-line">C:\Users\Harin&gt;dir /b skills</div>
     <div className="icon-container">
     <div className="icon">
         <a href="https://ml.cms.waikato.ac.nz/weka" target="_blank" rel="noopener noreferrer">
@@ -140,8 +149,11 @@ const Skills = () => (
         <br></br>
       </div>
     </div>
+        <div className="cmd-line">C:\Users\Harin&gt;<span className="cmd-cursor" /></div>
+      </div>
+    </div>
+    </div>
   </div>
-  
 );
 
 export default Skills;
