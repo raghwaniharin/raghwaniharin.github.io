@@ -29,10 +29,11 @@ const Projects = () => (
             <div className="right">
               <div className="button-container">
                 <button
-                  title="Visit KK Decorators Quote App"
-                  onClick={() => window.open("https://kkdecorators.github.io/Quote/", "_blank")}
+                  title="Private Repository"
+                  style={{backgroundColor: "#666", cursor: "default"}}
+                  disabled
                 >
-                  VISIT WEBSITE
+                  PRIVATE REPOSITORY
                 </button>
               </div>
             </div>
