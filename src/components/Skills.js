@@ -64,10 +64,10 @@ const Skills = () => (
         <span className="icon-label">Python</span>
       </div>
       <div className="icon">
-        <a href="https://scikit-learn.org/" target="_blank" rel="noopener noreferrer">
+        <a href="https://www.mathworks.com/solutions/machine-learning.html" target="_blank" rel="noopener noreferrer">
           <i className="bi bi-diagram-3-fill icon-glyph" aria-label="Machine Learning"></i>
         </a>
-        <span className="icon-label">ML with Python</span>
+        <span className="icon-label">ML with Python &amp; MATLAB</span>
       </div>
       <div className="icon">
         <a href="https://www.raspberrypi.com/" target="_blank" rel="noopener noreferrer">
