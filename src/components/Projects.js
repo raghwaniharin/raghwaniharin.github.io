@@ -11,7 +11,7 @@ const Projects = () => (
           <div className="box1">
             <div className="left">
               <h1 className="redtitle">KK Decorators - Quote &amp; Business Manager</h1>
-              <h3>Web Application - Business Management Tool</h3>
+              <h3>Web Application - Firebase Authentication &amp; Database</h3>
 
               <p className="listtg">
                 A web application built for KK Decorators that helps the business generate professional
@@ -23,6 +23,12 @@ const Projects = () => (
                 Beyond quoting, the app helps the business track expenses and manage client schedules.
                 Every client quote is saved, building a searchable database of previous quotes that can
                 be revisited and reused for future jobs.
+              </p>
+
+              <p className="listtg">
+                Access is secured with <strong>Firebase Authentication</strong>, and all business data is
+                stored in <strong>Firebase</strong>. The website itself is purely the frontend, so no data
+                lives in the client code.
               </p>
             </div>
 
