@@ -64,6 +64,18 @@ const Skills = () => (
         <span className="icon-label">Python</span>
       </div>
       <div className="icon">
+        <a href="https://scikit-learn.org/" target="_blank" rel="noopener noreferrer">
+          <i className="bi bi-diagram-3-fill icon-glyph" aria-label="Machine Learning"></i>
+        </a>
+        <span className="icon-label">ML with Python</span>
+      </div>
+      <div className="icon">
+        <a href="https://www.raspberrypi.com/" target="_blank" rel="noopener noreferrer">
+          <i className="bi bi-cpu-fill icon-glyph" aria-label="IoT with Raspberry Pi"></i>
+        </a>
+        <span className="icon-label">IoT with Raspberry Pi</span>
+      </div>
+      <div className="icon">
         <a href="https://kotlinlang.org/" target="_blank" rel="noopener noreferrer">
           <img src="rs/icons/kotlin.jpg" alt="Kotlin"  className="icon-image" />
         </a>

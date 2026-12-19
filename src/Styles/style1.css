@@ -512,6 +512,80 @@ button:disabled:hover {
   color: var(--ink);
 }
 
+.icon-glyph {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 10px;
+  font-size: 54px;
+  line-height: 1;
+  background: var(--grad-main);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  transition: transform 0.3s ease;
+}
+
+.icon:hover .icon-glyph {
+  transform: scale(1.15);
+}
+
+/* ---------- Research ---------- */
+
+.research-card {
+  --accent: var(--teal);
+  width: calc(82% - 30px);
+  margin: 0 auto 20px;
+  border-top-color: var(--teal);
+  background:
+    linear-gradient(var(--card), var(--card)) padding-box,
+    linear-gradient(135deg, rgba(20, 184, 166, 0.15), rgba(14, 165, 233, 0.15)) border-box;
+}
+
+.research-icon {
+  font-size: 120px;
+  line-height: 1;
+  background: var(--grad-cool);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: float 6s ease-in-out infinite;
+}
+
+.research-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.research-tags span {
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--ink);
+  background: rgba(20, 184, 166, 0.15);
+  border: 1px solid rgba(20, 184, 166, 0.4);
+  border-radius: 999px;
+}
+
+.research-card .right {
+  flex-direction: column;
+  gap: 18px;
+}
+
+@media (max-width: 1024px) {
+  .research-card { width: calc(92% - 30px); }
+}
+
+@media (max-width: 600px) {
+  .research-card { width: 94%; }
+  .research-tags { justify-content: center; }
+  .research-icon { font-size: 80px; }
+}
+
 /* ---------- Education ---------- */
 
 ul.listtg {

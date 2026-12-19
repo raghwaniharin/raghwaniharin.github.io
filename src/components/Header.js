@@ -20,6 +20,7 @@ const Header = () => (
       <a className="rightlink" href="#education">Education</a>
       <a className="rightlink" href="#skills">Skills</a>
       <a className="rightlink" href="#projects">Projects</a>
+      <a className="rightlink" href="#research">Research</a>
       <a className="rightlink" href="#home">Home</a>
     </div>
   </div>
