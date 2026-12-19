@@ -556,6 +556,22 @@ ul.listtg {
   color: var(--edu);
 }
 
+.qualification + .qualification {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 2px dashed rgba(124, 58, 237, 0.25);
+}
+
+.edu-status {
+  display: inline-block;
+  padding: 4px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff !important;
+  background: var(--grad-cool);
+  border-radius: 999px;
+}
+
 /* ---------- Footer ---------- */
 
 .footer {
