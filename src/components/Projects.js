@@ -50,6 +50,46 @@ const Projects = () => (
 
       <div className="row">
         <div className="column">
+          <VSCodeWindow file="chess-game.md"><div className="box1">
+            <div className="left">
+              <h1 className="redtitle">JavaScript Chess Game</h1>
+              <h3>HTML5, CSS3, JavaScript &amp; jQuery</h3>
+
+              <p className="listtg">
+                A two-player chess game that runs right in the browser. Clicking a piece highlights every
+                legal move for it, and the game enforces each piece's movement rules, including blocked
+                paths, pawn double-steps, captures and castling.
+              </p>
+
+              <p className="listtg">
+                A turn indicator shows whose move it is, and the board can be reset at any time to start a
+                new game.
+              </p>
+
+              <p className="listtg project-credit">
+                Based on the JavaScript chess tutorial by THE SOLUTION HUB.
+              </p>
+            </div>
+
+            <div className="right">
+              <div className="button-container">
+                <a href="/chessgame/" title="Play the chess game">
+                  <img src="/rs/chessgame.jpg" alt="Chess game board" className="project-preview" />
+                </a>
+                <button
+                  title="Play the chess game"
+                  onClick={() => { window.location.href = "/chessgame/"; }}
+                >
+                  PLAY CHESS
+                </button>
+              </div>
+            </div>
+          </div></VSCodeWindow>
+        </div>
+      </div>
+
+      <div className="row">
+        <div className="column">
           <VSCodeWindow file="kaimap.md"><div className="box1">
             <div className="left">
               <h1 className="redtitle">KaiMap - Grocery Price Comparison Platform</h1>
